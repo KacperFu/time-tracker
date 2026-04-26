@@ -14,7 +14,8 @@ dotenv.config();
 const app = express();
 const PORT = Number(process.env.PORT ?? 3001);
 
-app.use(cors({ origin: "http://localhost:5173", credentials: true }));
+const ALLOWED_ORIGIN = process.env.FRONTEND_URL ?? "http://localhost:5173";
+app.use(cors({ origin: ALLOWED_ORIGIN, credentials: true }));
 app.use(express.json());
 
 app.use("/api/auth",     authRoutes);
