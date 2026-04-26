@@ -1,0 +1,6 @@
+---
+pid: 6644
+cwd: |
+  C:\Users\Dell
+---
+PS C:\Users\Dell>
